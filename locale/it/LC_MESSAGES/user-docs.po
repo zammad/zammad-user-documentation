@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Zammad (for Agents)\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-28 15:08+0200\n"
-"PO-Revision-Date: 2026-11-08 20:12+0000\n"
+"PO-Revision-Date: 2026-12-07 09:12+0000\n"
 "Last-Translator: albanobattistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <https://translations.zammad.org/projects/"
 "documentations/user-documentation-pre-release/it/>\n"
@@ -2513,18 +2513,12 @@ msgid "Via Overviews"
 msgstr "Tramite Panoramiche"
 
 #: ../basics/find-tickets.rst:11
-#, fuzzy
-#| msgid ""
-#| "If you search for new tickets to work on, your first look should be in "
-#| "the overview section. This section gives you a rough overview. More "
-#| "details are covered in a separate overview page."
 msgid ""
 "If you search for new tickets to work on, your first look should be in the "
 "overview section. This section gives you a rough overview."
 msgstr ""
-"Se cerchi nuovi ticket su cui lavorare, il tuo primo sguardo dovrebbe essere "
-"nella sezione panoramiche. Questa sezione ti dà una panoramica generale. Più "
-"dettagli sono trattati in una pagina di panoramica separata."
+"Se cerchi nuovi ticket su cui lavorare, dovresti innanzitutto consultare la "
+"sezione panoramica. Questa sezione ti offre una visione d'insieme indicativa."
 
 #: ../basics/find-tickets.rst:14
 msgid ""
@@ -2656,34 +2650,47 @@ msgid ""
 "its details without opening it. A click on the title or on the ticket number "
 "opens the ticket as usual."
 msgstr ""
+"Passa il cursore sul titolo o sul numero di un ticket in una visualizzazione "
+"d'insieme per vederne i dettagli senza aprirlo. Cliccando sul titolo o sul "
+"numero del ticket, il ticket si aprirà come di consueto."
 
 #: ../basics/find-tickets.rst:69
 msgid ""
 "Besides the title, the number and a button that copies the number, the "
 "popover shows the following if available:"
 msgstr ""
+"Oltre al titolo, al numero e a un pulsante che copia il numero, il popover "
+"mostra quanto segue, se disponibile:"
 
 #: ../basics/find-tickets.rst:72
 msgid ""
 "A **Checked** badge with the number of completed and total checklist items. "
 "It opens the checklist of the ticket."
 msgstr ""
+"Un indicatore **Completato** con il numero di elementi della checklist "
+"completati rispetto al totale. Apre la checklist del ticket."
 
 #: ../basics/find-tickets.rst:74
 msgid ""
 "A **Customer sentiment** badge with the customer mood detected by AI. It "
 "opens the AI summary of the ticket."
 msgstr ""
+"Un indicatore di **sentimento del cliente** che mostra lo stato d'animo del "
+"cliente rilevato dall'intelligenza artificiale. Aprendolo, si accede al "
+"riassunto del ticket generato dall'IA."
 
 #: ../basics/find-tickets.rst:76
 msgid "The customer intent from the AI summary."
-msgstr ""
+msgstr "L'intento del cliente, ricavato dal riassunto dell'IA."
 
 #: ../basics/find-tickets.rst:77
 msgid ""
 "The first and the latest article, each with a short preview of its text. If "
 "the AI summary contains a customer intent, only the latest article is shown."
 msgstr ""
+"Il primo e l'ultimo articolo, ciascuno accompagnato da una breve anteprima "
+"del proprio testo. Se il riassunto generato dall'IA contiene un'intenzione "
+"del cliente, viene mostrato solo l'ultimo articolo."
 
 #: ../basics/find-tickets.rst:80
 msgid ""
@@ -2692,6 +2699,11 @@ msgid ""
 "the AI summary feature is enabled and a summary already exists for the "
 "ticket."
 msgstr ""
+"I badge e il testo generato dall'IA richiedono la funzionalità "
+"corrispondente. Il badge della checklist viene visualizzato solo quando il "
+"ticket presenta una checklist aperta, mentre gli elementi relativi all'IA "
+"compaiono solo se la funzionalità di riepilogo tramite IA è attiva e per il "
+"ticket è già disponibile un riepilogo."
 
 #: ../basics/find-tickets.rst:87
 msgid "Via Search"
@@ -2958,6 +2970,11 @@ msgid ""
 "change the state. The ticket switches to open automatically as soon as an "
 "agent sends the first public reply."
 msgstr ""
+"**Nuovo**: stato dei nuovi ticket per i quali un agente non ha ancora "
+"inviato una risposta pubblica. L'aggiunta di una nota interna o la modifica "
+"di altri attributi del ticket non ne altera lo stato. Il ticket passa "
+"automaticamente allo stato \"aperto\" non appena un agente invia la prima "
+"risposta pubblica."
 
 #: ../basics/ticket-basics.rst:71
 msgid ""
@@ -3674,7 +3691,7 @@ msgstr "Evidenziatori di ticket"
 
 #: ../basics/work-with-tickets.rst:269
 msgid "Unprocessable Email Tickets"
-msgstr ""
+msgstr "Ticket email non elaborabili"
 
 #: ../basics/work-with-tickets.rst:271
 msgid ""
@@ -3683,16 +3700,24 @@ msgid ""
 "a warning above the conversation states that the ticket was created because "
 "the email could not be processed. Two buttons let you look at what arrived:"
 msgstr ""
+"Zammad trasforma le email in arrivo in ticket. Quando un'email non può "
+"essere elaborata, il ticket non la visualizza come un elemento della "
+"conversazione; al suo posto, un avviso sopra la conversazione indica che il "
+"ticket è stato creato proprio perché l'email non è stata elaborata. Due "
+"pulsanti consentono di esaminare il contenuto ricevuto:"
 
 #: ../basics/work-with-tickets.rst:276
 msgid "``Download raw email``: the email as the sender sent it."
 msgstr ""
+"``Scarica l'email grezza``: l'email così come è stata inviata dal mittente."
 
 #: ../basics/work-with-tickets.rst:277
 msgid ""
 "``Download processing log``: the technical details Zammad logged when "
 "processing failed."
 msgstr ""
+"``Scarica il log di elaborazione``: i dettagli tecnici registrati da Zammad "
+"quando l'elaborazione non è andata a buon fine."
 
 #: ../basics/work-with-tickets.rst:280
 msgid ""
@@ -3700,6 +3725,10 @@ msgid ""
 "address, because Zammad could not read a usable sender address. What you do "
 "next depends on what the raw email reveals:"
 msgstr ""
+"Il ticket potrebbe non indicare alcun cliente, oppure mostrare un cliente "
+"privo di indirizzo email, poiché Zammad non è riuscito a rilevare un "
+"indirizzo del mittente utilizzabile. Il da farsi dipende da ciò che emerge "
+"dall'email grezza:"
 
 #: ../basics/work-with-tickets.rst:284
 msgid ""
@@ -3707,18 +3736,26 @@ msgid ""
 "missing address via **Edit customer**, or use **Change customer** to pick "
 "the customer you want to answer."
 msgstr ""
+"**Indirizzo del mittente non valido**: l'email originale indica chi ha "
+"scritto. Correggi l'indirizzo mancante tramite **Modifica cliente** oppure "
+"usa **Cambia cliente** per selezionare il cliente a cui desideri rispondere."
 
 #: ../basics/work-with-tickets.rst:287
 msgid ""
 "**No sender at all**: the ticket has no customer. Look up who wrote in the "
 "raw email and use **Change customer** to pick them."
 msgstr ""
+"**Nessun mittente**: il ticket non ha un cliente associato. Verifica chi ha "
+"scritto nell'email originale e utilizza **Cambia cliente** per selezionarlo."
 
 #: ../basics/work-with-tickets.rst:289
 msgid ""
 "**Nothing readable**: check the processing log, close the ticket and hand "
 "the raw email and the processing log to your administrator."
 msgstr ""
+"**Nessun contenuto leggibile**: controlla il log di elaborazione, chiudi il "
+"ticket e consegna l'email originale e il log di elaborazione al tuo "
+"amministratore."
 
 #: ../basics/work-with-tickets.rst:294
 msgid ""
@@ -4345,13 +4382,6 @@ msgid "External Authentication"
 msgstr "Autenticazione Esterna"
 
 #: ../basics/zammad-glossary.rst:246
-#, fuzzy
-#| msgid ""
-#| "External authentication is an easy, one-click option for your users to "
-#| "log into Zammad. It has various benefits: not only is it faster but it "
-#| "also means that your users will have to remember fewer passwords. Zammad "
-#| "currently supports more than ten login providers, such as Facebook, "
-#| "GitHub, GitLab, Google, or Microsoft / Office365."
 msgid ""
 "External authentication is an easy, one-click option for your users to log "
 "into Zammad. It has various benefits: not only is it faster but it also "
@@ -4362,25 +4392,26 @@ msgid ""
 "straight to that provider's sign-in page without a click on the login screen "
 "first."
 msgstr ""
-"L'autenticazione esterna è un'opzione facile, con un solo clic, per i tuoi "
-"utenti per accedere a Zammad. Ha vari benefici: non solo è più veloce ma "
-"significa anche che i tuoi utenti dovranno ricordare meno password. Zammad "
-"supporta attualmente più di dieci provider di login, come Facebook, GitHub, "
-"GitLab, Google, o Microsoft / Office365."
+"L'autenticazione esterna rappresenta un'opzione semplice, attivabile con un "
+"solo clic, che consente agli utenti di accedere a Zammad. I vantaggi sono "
+"molteplici: oltre a velocizzare la procedura, permette agli utenti di dover "
+"ricordare un minor numero di password. Attualmente, Zammad supporta oltre "
+"dieci provider di accesso, tra cui Facebook, GitHub, GitLab, Google e "
+"Microsoft / Office365. Se l'accesso a Zammad avviene tramite un unico "
+"provider, gli amministratori possono configurare il sistema in modo da "
+"reindirizzare l'utente direttamente alla pagina di login di tale provider, "
+"evitando il passaggio intermedio della schermata di accesso di Zammad."
 
 #: ../basics/zammad-glossary.rst:255
-#, fuzzy
-#| msgid ""
-#| "See our :admin-docs:`admin documentation </settings/security/third-"
-#| "party.html>` for all third party authentication providers."
 msgid ""
 "See our :admin-docs:`admin documentation </settings/security/third-"
 "party.html>` for all third party authentication providers and the :admin-"
 "docs:`automatic third-party login </settings/security/base.html>`."
 msgstr ""
-"Vedi la nostra :admin-docs:`documentazione amministratore </settings/"
-"security/third-party.html>` per tutti i provider di autenticazione di terze "
-"parti."
+"Consulta la nostra :admin-docs:`documentazione per gli amministratori </"
+"settings/security/third-party.html>` per conoscere tutti i provider di "
+"autenticazione di terze parti e il :admin-docs:`accesso automatico tramite "
+"terze parti </settings/security/base.html>`."
 
 #: ../basics/zammad-glossary.rst:260
 msgid "F"
@@ -5927,6 +5958,11 @@ msgid ""
 "such as a chat application or a coding tool, see :doc:`MCP Server </extras/"
 "mcp-server>`."
 msgstr ""
+"Zammad offre funzionalità basate sull' IA per aiutarti a gestire i ticket di "
+"assistenza in modo più efficiente. Per lavorare sui tuoi ticket tramite "
+"un'applicazione basata su IA che già utilizzi – come un'applicazione di chat "
+"o uno strumento di programmazione – consulta :doc:`MCP Server </extras/mcp-"
+"server>`."
 
 #: ../extras/ai-features.rst:12
 msgid ""
@@ -6209,7 +6245,7 @@ msgid ""
 "the AI generation."
 msgstr ""
 "La risposta include una nota nel contenuto e un tag (``ai-generated``) "
-"riguardo alla generazione tramite IA."
+"riguardo alla generazione tramite AI."
 
 #: ../extras/ai-features.rst:124
 msgid ""
@@ -6243,15 +6279,6 @@ msgid "Knowledge Base Answer Suggestion"
 msgstr "Suggerimento risposta della Knowledge Base"
 
 #: ../extras/ai-features.rst:136
-#, fuzzy
-#| msgid ""
-#| "This feature compares the ticket content against the knowledge base and "
-#| "shows relevant answers under **Suggested knowledge** if they meet the "
-#| "admin-configured score threshold. Each suggestion shows the title of the "
-#| "answer and more details on hover. An additional relevance score is only "
-#| "shown to users with the corresponding admin permissions. Click on the "
-#| "title to open the answer in the knowledge base. Click the ``+`` on the "
-#| "right side to link it to the ticket."
 msgid ""
 "This feature compares the ticket content against the knowledge base and "
 "shows relevant answers under **Suggested** if they meet the admin-configured "
@@ -6261,14 +6288,17 @@ msgid ""
 "in the knowledge base. Click the ``+`` on the right side to link it to the "
 "ticket. Linked answers are listed above under **Linked**."
 msgstr ""
-"Questa funzione confronta il contenuto del ticket con la knowledge base e "
-"mostra le risposte pertinenti nella sezione **Conoscenza suggerita** se "
-"soddisfano la soglia di punteggio configurata dall'amministratore. Ogni "
-"suggerimento mostra il titolo della risposta e ulteriori dettagli al "
-"passaggio del mouse. Un punteggio di pertinenza aggiuntivo viene mostrato "
-"solo agli utenti con le autorizzazioni di amministratore corrispondenti. "
-"Clicca sul titolo per aprire la risposta nella knowledge base. Clicca sul "
-"simbolo ``+`` a destra per collegarla al ticket."
+"Questa funzionalità confronta il contenuto del ticket con la base di "
+"conoscenza e mostra le risposte pertinenti nella sezione **Suggerito**, a "
+"condizione che soddisfino la soglia di punteggio configurata "
+"dall'amministratore. Ogni suggerimento riporta il titolo della risposta; "
+"passando il cursore su di esso, è possibile visualizzare ulteriori dettagli. "
+"Un punteggio di pertinenza aggiuntivo viene mostrato esclusivamente agli "
+"utenti che dispongono delle relative autorizzazioni di amministratore. "
+"Clicca sul titolo per aprire la risposta all'interno della base di "
+"conoscenza. Clicca sul simbolo ``+`` sulla destra per collegarla al ticket. "
+"Le risposte collegate vengono elencate più in alto, nella sezione "
+"**Collegate**."
 
 #: ../extras/ai-features.rst:144
 msgid ""
@@ -7144,13 +7174,15 @@ msgid ""
 "is written back to the tracker. Issues only: pull requests and merge "
 "requests cannot be linked."
 msgstr ""
+"Con l'integrazione del tracker dei problemi, puoi collegare i problemi di "
+"GitHub e GitLab a un ticket e seguirne lo stato mentre ci lavori. Zammad "
+"memorizza solo gli URL dei problemi sul ticket. Titolo, stato, tipo, "
+"traguardo, assegnatari ed etichette vengono letti da GitHub o GitLab ogni "
+"volta che apri il pannello. Nulla viene riscritto nel tracker. Solo "
+"problemi: le richieste pull e le richieste di unione non possono essere "
+"collegate."
 
 #: ../extras/github-gitlab-integration.rst:11
-#, fuzzy
-#| msgid ""
-#| "This feature is **optional**; if you don't see it in the ticket view, "
-#| "that means your administrator hasn't enabled it yet. Administrators can "
-#| "learn more :admin-docs:`here </system/integrations/i-doit.html>`."
 msgid ""
 "The panels are optional. If you don't see them in the ticket sidebar, your "
 "administrator hasn't enabled the integration yet. Customers don't see the "
@@ -7158,20 +7190,20 @@ msgid ""
 "system/integrations/github.html>` and :admin-docs:`GitLab </system/"
 "integrations/gitlab.html>` integration pages."
 msgstr ""
-"Questa funzione è **opzionale**; se non la vedi nella vista ticket, "
-"significa che il tuo amministratore non l'ha ancora abilitata. Gli "
-"amministratori possono saperne di più :admin-docs:`qui </system/integrations/"
-"i-doit.html>`."
+"I pannelli sono opzionali. Se non li visualizzi nella barra laterale del "
+"ticket, significa che l'amministratore non ha ancora attivato "
+"l'integrazione. Anche i clienti non vedono i relativi collegamenti. Gli "
+"amministratori possono trovare maggiori informazioni nelle pagine di "
+"integrazione per :admin-docs:`GitHub </system/integrations/github.html>` e "
+":admin-docs:`GitLab </system/integrations/gitlab.html>`."
 
 #: ../extras/github-gitlab-integration.rst:None
 msgid "Sidebar with opened GitHub panel and linked issue."
-msgstr ""
+msgstr "Barra laterale con pannello GitHub aperto e issue collegata."
 
 #: ../extras/github-gitlab-integration.rst:22
-#, fuzzy
-#| msgid "View related issues"
 msgid "View Linked Issues"
-msgstr "Visualizzare problemi correlati"
+msgstr "Visualizza problemi collegati"
 
 #: ../extras/github-gitlab-integration.rst:24
 msgid ""
@@ -7186,12 +7218,23 @@ msgid ""
 "changes. If the panel shows ``Loading failed.`` instead of the issues, ask "
 "your administrator to check the token."
 msgstr ""
+"Apri la scheda **GitHub** o **GitLab** nella barra laterale di un ticket a "
+"cui sono già stati collegati dei ticket (issue). Ogni voce inizia con "
+"un'icona che indica lo stato dell'issue, seguita dal numero e dal titolo "
+"della stessa. Clicca sul titolo per aprire l'issue su GitHub o GitLab. Per "
+"ogni elemento vengono visualizzati anche la **Milestone**, gli **Assignees** "
+"e le **Labels**. Nel caso di GitHub, viene indicato anche il **Type** (tipo)"
+". Un campo appare solo se l'issue ne possiede uno. Il badge sulla scheda "
+"indica il numero totale di issue collegate, non solo di quelle aperte. "
+"Zammad rileva lo stato al momento del caricamento del pannello, ma non "
+"monitora le issue in tempo reale; pertanto, non viene inviata alcuna "
+"notifica in caso di modifiche a un'issue. Se nel pannello compare la scritta "
+"``Loading failed.`` anziché l'elenco delle issue, chiedi al tuo "
+"amministratore di verificare il token."
 
 #: ../extras/github-gitlab-integration.rst:36
-#, fuzzy
-#| msgid "Link a new issue"
 msgid "Link an Issue"
-msgstr "Collegare un nuovo problema"
+msgstr "Collega un problema"
 
 #: ../extras/github-gitlab-integration.rst:38
 msgid ""
@@ -7201,6 +7244,12 @@ msgid ""
 "group1/project1/-/issues/1``. While you create a ticket, you can link issues "
 "too. They are saved with the new ticket."
 msgstr ""
+"Seleziona **Collega issue** dal menu accanto al titolo del pannello, "
+"inserisci l'URL di una specifica issue e conferma. Zammad accetta link come "
+"``https://github.com/organization/repository/issues/42`` oppure ``https://"
+"git.example.com/group1/project1/-/issues/1``. È possibile collegare delle "
+"issue anche durante la creazione di un ticket; queste verranno salvate "
+"insieme al nuovo ticket."
 
 #: ../extras/github-gitlab-integration.rst:44
 msgid ""
@@ -7209,12 +7258,15 @@ msgid ""
 "the API token cannot read its repository or project. Ask your administrator "
 "to check the token in that case."
 msgstr ""
+"Zammad ignora un URL che è già collegato al ticket. Inoltre, rifiuta un URL "
+"che non è in grado di risolvere, solitamente perché il problema non esiste "
+"oppure perché il token API non è autorizzato a leggere il relativo "
+"repository o progetto. In tal caso, chiedi al tuo amministratore di "
+"verificare il token."
 
 #: ../extras/github-gitlab-integration.rst:50
-#, fuzzy
-#| msgid "Link a new issue"
 msgid "Unlink an Issue"
-msgstr "Collegare un nuovo problema"
+msgstr "Scollega un problema"
 
 #: ../extras/github-gitlab-integration.rst:52
 msgid ""
@@ -7222,6 +7274,10 @@ msgid ""
 "reference from the ticket and leaves the issue untouched in GitHub or "
 "GitLab. Other tickets that link the same issue keep their own reference."
 msgstr ""
+"Fai clic sul pulsante ``X`` accanto al titolo di un elemento (issue). La "
+"rimozione del collegamento elimina il riferimento dal ticket, lasciando "
+"l'elemento invariato su GitHub o GitLab. Gli altri ticket che rimandano allo "
+"stesso elemento mantengono il proprio riferimento."
 
 #: ../extras/i-doit-track-company-property.rst:2
 msgid "i-doit: Track Company Property"
@@ -7861,7 +7917,7 @@ msgstr ""
 
 #: ../extras/mcp-server.rst:2
 msgid "MCP Server"
-msgstr ""
+msgstr "Server MCP"
 
 #: ../extras/mcp-server.rst:4
 msgid ""
@@ -7870,6 +7926,12 @@ msgid ""
 "tool, and read, find and update your tickets from there. The server is part "
 "of every installation, you do not install or run anything in addition."
 msgstr ""
+"Zammad dispone di un proprio server per il *Model Context Protocol* (MCP). "
+"Puoi collegarvi un client di intelligenza artificiale che già utilizzi – ad "
+"esempio un'applicazione di chat o uno strumento di programmazione – per "
+"leggere, cercare e aggiornare i tuoi ticket direttamente da lì. Il server è "
+"incluso in ogni installazione: non è necessario installare o eseguire nulla "
+"di aggiuntivo."
 
 #: ../extras/mcp-server.rst:9
 msgid ""
@@ -7878,20 +7940,27 @@ msgid ""
 "``https://zammad.example.com/mcp`` fails, ask your admin whether the server "
 "is enabled."
 msgstr ""
+"La possibilità per il server di accettare connessioni dipende da una scelta "
+"dell'amministratore; consulta la documentazione dedicata: :admin-"
+"docs:`Impostazioni API </system/api.html>`. Se un tentativo di connessione a "
+"``https://zammad.example.com/mcp`` non va a buon fine, chiedi al tuo "
+"amministratore se il server è abilitato."
 
 #: ../extras/mcp-server.rst:15
 msgid "Connect an AI Client"
-msgstr ""
+msgstr "Collega un client IA"
 
 #: ../extras/mcp-server.rst:17
 msgid ""
 "Connecting takes a personal access token and the address of the server in "
 "your client."
 msgstr ""
+"Per effettuare la connessione, nel proprio client sono necessari un token di "
+"accesso personale e l'indirizzo del server."
 
 #: ../extras/mcp-server.rst:21
 msgid "Create a Personal Access Token"
-msgstr ""
+msgstr "Crea un token di accesso personale"
 
 #: ../extras/mcp-server.rst:23
 msgid ""
@@ -7902,10 +7971,16 @@ msgid ""
 "can give the token an expiration date. Copy the token that Zammad shows you "
 "when the token is created."
 msgstr ""
+"Il client si connette utilizzando un token di accesso personale relativo al "
+"tuo account. Accedi al tuo profilo (*Avatar > Profilo > Token di accesso*, "
+"vedi :doc:`Impostazioni personali </extras/user-menu-profile-settings>`) e "
+"crea un token con il permesso ``ticket.agent``, in modo che il client possa "
+"operare sui ticket. È possibile impostare una data di scadenza per il token. "
+"Copia il token che Zammad ti mostrerà al momento della creazione."
 
 #: ../extras/mcp-server.rst:31
 msgid "Add Zammad to Your Client"
-msgstr ""
+msgstr "Aggiungi Zammad al tuo client"
 
 #: ../extras/mcp-server.rst:33
 msgid ""
@@ -7914,34 +7989,43 @@ msgid ""
 "Bearer`` header with every request. Supporting the transport alone is not "
 "enough. Such a client asks for the same three entries:"
 msgstr ""
+"Aggiungi Zammad al client come server MCP. Il client deve supportare il "
+"trasporto MCP *Streamable HTTP* e avere la possibilità di inviare "
+"un'intestazione fissa ``Authorization: Bearer`` in ogni richiesta. Il solo "
+"supporto per il trasporto non è sufficiente. Un client di questo tipo "
+"richiede le stesse tre voci:"
 
 #: ../extras/mcp-server.rst:40
 msgid "Server address"
-msgstr ""
+msgstr "Indirizzo del server"
 
 #: ../extras/mcp-server.rst:39
 msgid ""
 "The domain you open Zammad with, with ``/mcp`` after it: ``https://"
 "zammad.example.com/mcp``."
 msgstr ""
+"Il dominio con cui accedi a Zammad, seguito da ``/mcp``: ``https://"
+"zammad.example.com/mcp``."
 
 #: ../extras/mcp-server.rst:43
 msgid "Transport"
-msgstr ""
+msgstr "Trasporto"
 
 #: ../extras/mcp-server.rst:43
 msgid "Streamable HTTP."
-msgstr ""
+msgstr "Streamable HTTP."
 
 #: ../extras/mcp-server.rst:47
 msgid "Token"
-msgstr ""
+msgstr "Token"
 
 #: ../extras/mcp-server.rst:46
 msgid ""
 "``Authorization: Bearer {your token}``, sent as an HTTP header with every "
 "request."
 msgstr ""
+"``Authorization: Bearer {your token}``, inviato come intestazione HTTP a "
+"ogni richiesta."
 
 #: ../extras/mcp-server.rst:49
 msgid ""
@@ -7949,6 +8033,11 @@ msgid ""
 "with the address and the header. Replace ``zammad.example.com`` with the "
 "domain you open Zammad with and ``{your token}`` with the token you copied:"
 msgstr ""
+"I client che leggono una configurazione JSON – come molti fanno – "
+"considerano Zammad come un server, utilizzando l'indirizzo e l'intestazione "
+"(header) forniti. Sostituisci ``zammad.example.com`` con il dominio che "
+"utilizzi per accedere a Zammad e ``{your token}`` con il token che hai "
+"copiato:"
 
 #: ../extras/mcp-server.rst:68
 msgid ""
@@ -7956,6 +8045,10 @@ msgid ""
 "that others can read or that ends up in a repository. Keep the file private, "
 "or use the reference to a stored secret where your client supports one."
 msgstr ""
+"Il token funziona come una password. Non inserirlo in un file di "
+"configurazione che altri possano leggere o che finisca in un repository. "
+"Mantieni il file privato oppure, se il tuo client lo consente, utilizza un "
+"riferimento a un segreto memorizzato altrove."
 
 #: ../extras/mcp-server.rst:72
 msgid ""
@@ -7963,6 +8056,10 @@ msgid ""
 "connection works, a first request such as \"Show my assigned tickets\" shows "
 "whether the client reaches Zammad."
 msgstr ""
+"Altri client richiedono le stesse tre voci nel proprio modulo. Una volta "
+"stabilita la connessione, una prima richiesta, come ad esempio \"Mostra i "
+"ticket a me assegnati\", permette di verificare se il client riesce a "
+"comunicare con Zammad."
 
 #: ../extras/mcp-server.rst:76
 msgid ""
@@ -7970,10 +8067,13 @@ msgid ""
 "Zammad with. If the connection fails, check that the client uses exactly "
 "that address."
 msgstr ""
+"Zammad risponde esclusivamente all'indirizzo per cui è configurato, ovvero "
+"quello che utilizzi per accedere a Zammad. Se la connessione non riesce, "
+"verifica che il client utilizzi esattamente quell'indirizzo."
 
 #: ../extras/mcp-server.rst:81
 msgid "What the Client Can Do"
-msgstr ""
+msgstr "Cosa può fare il client"
 
 #: ../extras/mcp-server.rst:83
 msgid ""
@@ -7983,24 +8083,34 @@ msgid ""
 "tools from the server. The complete list of the tools, with the access of "
 "each and its limits, is in the :docs:`MCP tool reference </api/mcp.html>`."
 msgstr ""
+"Il client connesso opera in base alle tue autorizzazioni: può eseguire "
+"esattamente ciò che il token e il tuo account consentono, né più né meno, e "
+"registra le modifiche apportate come effettuate da te. Un utente privo di "
+"autorizzazioni da agente, come ad esempio un cliente, non riceve alcun "
+"strumento dal server. L'elenco completo degli strumenti, con i relativi "
+"livelli di accesso e le relative limitazioni, è disponibile nel "
+":docs:`riferimento agli strumenti MCP </api/mcp.html>`."
 
 #: ../extras/mcp-server.rst:89
 msgid ""
 "Open a ticket by its number, its ID or a pasted link, and read its messages, "
 "internal notes, attachments, history and shared draft."
 msgstr ""
+"Apri un ticket tramite il suo numero, il suo ID o un link incollato, e leggi "
+"i relativi messaggi, note interne, allegati, cronologia e bozza condivisa."
 
 #: ../extras/mcp-server.rst:92
-#, fuzzy
-#| msgid "You can find tabs for your opened tickets, users and organizations."
 msgid "Read a ticket's customer and organization."
-msgstr "Puoi trovare schede per i tuoi ticket aperti, utenti e organizzazioni."
+msgstr "Leggere i ticket relativi al cliente e all'organizzazione."
 
 #: ../extras/mcp-server.rst:94
 msgid ""
 "Find tickets by words and by names, such as the customer, organization, "
 "state, owner, group or priority of a ticket."
 msgstr ""
+"Trova i ticket tramite parole e nomi, come ad esempio il cliente, "
+"l'organizzazione, lo stato, il proprietario, il gruppo o la priorità di un "
+"ticket."
 
 #: ../extras/mcp-server.rst:97
 msgid ""
@@ -8008,29 +8118,38 @@ msgid ""
 "by creation or last update, so that the client can start at the oldest "
 "ticket."
 msgstr ""
+"Elenca le tue panoramiche e i relativi ticket, e ordina gli elenchi – ad "
+"esempio in base alla data di creazione o all'ultimo aggiornamento – in modo "
+"che il client possa iniziare dal ticket più datato."
 
 #: ../extras/mcp-server.rst:101
 msgid "Search users, organizations and the knowledge base."
-msgstr ""
+msgstr "Cerca utenti, organizzazioni e la knowledge base."
 
 #: ../extras/mcp-server.rst:103
 msgid ""
 "Read the text of files attached to a message: text files up to 10 MB, other "
 "files come back as a link to download them."
 msgstr ""
+"Leggi il contenuto dei file allegati a un messaggio: per i file di testo "
+"fino a 10 MB, il contenuto viene visualizzato direttamente; per gli altri "
+"file, viene fornito un link per il download."
 
 #: ../extras/mcp-server.rst:106
 msgid "Change ticket attributes, set tags and add internal notes."
 msgstr ""
+"Modifica gli attributi del ticket, imposta dei tag e aggiungi note interne."
 
 #: ../extras/mcp-server.rst:108
 msgid ""
 "Save and send shared drafts, and link tickets and knowledge base answers."
 msgstr ""
+"Salva e invia bozze condivise, e collega ticket e risposte della knowledge "
+"base."
 
 #: ../extras/mcp-server.rst:110
 msgid "Create tickets and write messages."
-msgstr ""
+msgstr "Crea ticket e scrivi messaggi."
 
 #: ../extras/mcp-server.rst:112
 msgid ""
@@ -8039,6 +8158,12 @@ msgid ""
 "accept plain text only, HTML is refused there. Files cannot be sent through "
 "the client: if you want to send one, add it to the message in Zammad itself."
 msgstr ""
+"Messaggi, note e bozze possono essere scritti come testo semplice o in "
+"formato HTML. Nel secondo caso, Zammad rimuove i marcatori non sicuri. SMS, "
+"Telegram, WhatsApp e Facebook accettano esclusivamente testo semplice; il "
+"formato HTML viene rifiutato. Non è possibile inviare file tramite il "
+"client: se desideri inviarne uno, aggiungilo al messaggio direttamente "
+"all'interno di Zammad."
 
 #: ../extras/mcp-server.rst:117
 msgid ""
@@ -8046,10 +8171,14 @@ msgid ""
 "and records it. You can also tell it that you account no time, and Zammad "
 "then records the message without accounted time."
 msgstr ""
+"Nei casi in cui un ticket richieda la contabilizzazione del tempo, il "
+"sistema ti chiederà di indicare la durata dell'attività e la registrerà. "
+"Puoi anche specificare che non è previsto alcun conteggio del tempo: in tal "
+"caso, Zammad registrerà il messaggio senza associare alcun tempo."
 
 #: ../extras/mcp-server.rst:122
 msgid "Approval of Outgoing Messages"
-msgstr ""
+msgstr "Approvazione dei messaggi in uscita"
 
 #: ../extras/mcp-server.rst:124
 msgid ""
@@ -8058,6 +8187,10 @@ msgid ""
 "message, the recipients and the visibility, and Zammad sends only after you "
 "accept."
 msgstr ""
+"Laddove il client lo consente, Zammad ti chiede di approvare un messaggio "
+"prima che questo raggiunga il cliente. La richiesta di approvazione mostra "
+"il testo completo del messaggio, i destinatari e la visibilità; Zammad "
+"procede all'invio solo dopo che avrai dato il tuo consenso."
 
 #: ../extras/mcp-server.rst:129
 msgid ""
@@ -8065,6 +8198,10 @@ msgid ""
 "client can then offer to save the text as the ticket's shared draft, where "
 "the group allows shared drafts, for you to send it from Zammad itself."
 msgstr ""
+"Se rifiuti, Zammad non invia nulla e non apporta alcuna modifica al ticket. "
+"Il client può quindi proporre di salvare il testo come bozza condivisa del "
+"ticket – laddove il gruppo consenta l'uso di bozze condivise – così che tu "
+"possa inviarlo direttamente da Zammad."
 
 #: ../extras/mcp-server.rst:133
 msgid ""
@@ -8075,6 +8212,16 @@ msgid ""
 "Keep the approval of tool calls enabled in your client, because a client "
 "that runs them without a prompt sends a message without any further question."
 msgstr ""
+"Un client che non è in grado di visualizzare il modulo di approvazione si "
+"affida alla propria approvazione della chiamata allo strumento, esattamente "
+"come avviene per qualsiasi altra modifica; di conseguenza, Zammad non "
+"richiede una seconda conferma. Zammad necessita comunque di un tuo assenso "
+"per due tipi di operazioni: la sostituzione di una bozza condivisa già "
+"salvata e la chiusura di un ticket la cui checklist risulta incompleta. È "
+"opportuno mantenere attiva l'approvazione delle chiamate agli strumenti nel "
+"proprio client, poiché, in caso contrario, il client le eseguirebbe "
+"automaticamente, inviando messaggi senza alcuna richiesta di conferma "
+"ulteriore."
 
 #: ../extras/mobile-view.rst:2
 msgid "Mobile View"
@@ -10220,16 +10367,9 @@ msgstr ""
 
 #: ../extras/user-menu-profile-settings.rst:0
 msgid "Token Access"
-msgstr "Accesso token"
+msgstr "Accesso con token"
 
 #: ../extras/user-menu-profile-settings.rst:197
-#, fuzzy
-#| msgid ""
-#| "Generate personal access tokens for third party applications to use the "
-#| "Zammad API. Send a token as HTTP header with your API calls, either as "
-#| "``Authorization: Token token={your token}`` or as ``Authorization: Bearer "
-#| "{your token}``. Both formats work for the same token. The API "
-#| "documentation shows both variants."
 msgid ""
 "Generate personal access tokens for third party applications to use the "
 "Zammad API. Send a token as HTTP header with your API calls, either as "
@@ -10239,12 +10379,15 @@ msgid ""
 "which works on your tickets through the :doc:`MCP server </extras/mcp-"
 "server>`."
 msgstr ""
-"Genera token di accesso personali per consentire alle applicazioni di terze "
-"parti di utilizzare le API di Zammad. Invia il token nell'intestazione HTTP "
-"delle chiamate API, utilizzando il formato ``Authorization: Token token={tuo "
-"token}`` oppure ``Authorization: Bearer {tuo token}``. Entrambi i formati "
-"sono validi per lo stesso token; la documentazione delle API riporta "
-"entrambe le varianti."
+"Genera token di accesso personali che le applicazioni di terze parti possano "
+"utilizzare per interagire con l'API di Zammad. Includi il token "
+"nell'intestazione HTTP delle tue chiamate API, utilizzando il formato "
+"``Authorization: Token token={il tuo token}`` oppure ``Authorization: Bearer "
+"{il tuo token}``. Entrambi i formati sono validi per lo stesso token; la "
+"documentazione dell'API riporta entrambe le varianti. Un esempio di "
+"applicazione che puoi collegare in questo modo è un client basato su "
+"intelligenza artificiale, che interviene sui tuoi ticket tramite il "
+":doc:`server MCP </extras/mcp-server>`."
 
 #: ../extras/user-menu-profile-settings.rst:206
 msgid ""
