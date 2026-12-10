@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Zammad (for Agents)\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-28 15:08+0200\n"
-"PO-Revision-Date: 2026-12-07 09:12+0000\n"
+"PO-Revision-Date: 2026-12-10 18:12+0000\n"
 "Last-Translator: albanobattistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <https://translations.zammad.org/projects/"
 "documentations/user-documentation-latest/it/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: ../advanced/keyboard-shortcuts.rst:2
 msgid "Keyboard Shortcuts"
@@ -6220,7 +6220,7 @@ msgstr ""
 
 #: ../extras/ai-features.rst:116
 msgid "Things to consider:"
-msgstr "Aspetti da considerare:"
+msgstr "Cose da considerare:"
 
 #: ../extras/ai-features.rst:118
 msgid ""
@@ -6232,12 +6232,13 @@ msgstr ""
 
 #: ../extras/ai-features.rst:120
 msgid "You are set as the answer's author."
-msgstr "Sei stato impostato come autore della risposta."
+msgstr "Vieni impostato come autore della risposta."
 
 #: ../extras/ai-features.rst:121
 msgid "The answer is generated in the default language of your knowledge base."
 msgstr ""
-"La risposta viene generata nella lingua predefinita della tua Knowledge base."
+"La risposta viene generata nella lingua predefinita della tua base di "
+"conoscenza."
 
 #: ../extras/ai-features.rst:122
 msgid ""
@@ -6269,10 +6270,10 @@ msgid ""
 "dialog before creating a new one. This gives you the chance to review "
 "existing related answers to prevent duplicate submissions."
 msgstr ""
-"Se esiste già una risposta simile nella knowledge base, Zammad la visualizza "
+"Se esiste già una risposta simile nella base di conoscenza, Zammad la mostra "
 "in una finestra di dialogo prima di crearne una nuova. Questo ti dà la "
-"possibilità di esaminare le risposte correlate esistenti ed evitare l'invio "
-"di duplicati."
+"possibilità di controllare le risposte correlate esistenti per evitare invii "
+"duplicati."
 
 #: ../extras/ai-features.rst:134
 msgid "Knowledge Base Answer Suggestion"
@@ -6305,8 +6306,8 @@ msgid ""
 "If no suggestions are available, the message \"No suggestions.\" is "
 "displayed instead."
 msgstr ""
-"Se non sono disponibili suggerimenti, viene visualizzato il messaggio "
-"\"Nessun suggerimento\"."
+"Se non ci sono suggerimenti disponibili, viene mostrato invece il messaggio "
+"\"Nessun suggerimento.\"."
 
 #: ../extras/ai-features.rst:150
 msgid "AI Agents"
@@ -6354,7 +6355,7 @@ msgstr "Screenshot che mostra la voce di cronologia ticket agente AI"
 
 #: ../extras/ai-features.rst:178
 msgid "Simultaneous work detection"
-msgstr "Rilevamento lavoro simultaneo"
+msgstr "Rilevamento del lavoro simultaneo"
 
 #: ../extras/ai-features.rst:170
 msgid ""
@@ -8795,7 +8796,7 @@ msgstr "Email sicura"
 
 #: ../extras/secure-email.rst:4
 msgid "Zammad supports two systems for secure email communication:"
-msgstr "Zammad supporta due sistemi per la comunicazione sicura tramite email:"
+msgstr "Zammad supporta due sistemi per la comunicazione email sicura:"
 
 #: ../extras/secure-email.rst:6
 msgid "**PGP** (Pretty Good Privacy)"
@@ -8803,15 +8804,15 @@ msgstr "**PGP** (Pretty Good Privacy)"
 
 #: ../extras/secure-email.rst:7
 msgid "**S/MIME** (Secure/Multipurpose Internet Mail Extensions)"
-msgstr "**S/MIME** (Estensioni di posta Internet sicure/multiuso)"
+msgstr "**S/MIME** (Secure/Multipurpose Internet Mail Extensions)"
 
 #: ../extras/secure-email.rst:9
 msgid ""
 "Both systems allow you to exchange **signed** and **encrypted** messages "
 "with others."
 msgstr ""
-"Entrambi i sistemi consentono di scambiare messaggi **firmati** e "
-"**crittografati** con altri."
+"Entrambi i sistemi ti permettono di scambiare messaggi **firmati** e "
+"**cifrati** con altri."
 
 #: ../extras/secure-email.rst:13
 msgid "Prerequisites"
@@ -8836,8 +8837,8 @@ msgid ""
 "Your administrator is responsible for adding all necessary certificates and "
 "keys in Zammad's admin settings."
 msgstr ""
-"È responsabilità dell'amministratore aggiungere tutti i certificati e le "
-"chiavi necessari nelle impostazioni di amministrazione di Zammad."
+"Il tuo amministratore è responsabile dell'aggiunta di tutti i certificati e "
+"le chiavi necessari nelle impostazioni di amministrazione di Zammad."
 
 #: ../extras/secure-email.rst:23
 msgid ""
@@ -8864,14 +8865,14 @@ msgid ""
 "with turned off encryption and activated signing). Read on to learn more "
 "about it and to find common errors."
 msgstr ""
-"Se questi requisiti vengono soddisfatti, la funzionalità dovrebbe funzionare "
-"immediatamente e Zammad crittografa, decrittografa, firma e verifica le "
-"firme delle email, se possibile. L'amministratore può definire un "
-"comportamento predefinito per ciascun gruppo. Tuttavia, è possibile "
-"sovrascrivere l'impostazione predefinita per ogni email in uscita attivando "
-"o disattivando la crittografia e la firma (vedere l'esempio nello screenshot "
-"sottostante con la crittografia disattivata e la firma attivata). Continuate "
-"a leggere per saperne di più e per individuare gli errori più comuni."
+"Se questi requisiti sono soddisfatti, la funzione dovrebbe funzionare subito "
+"e Zammad cifra, decifra, firma e verifica le firme delle email, se "
+"possibile. Il tuo amministratore può definire un comportamento predefinito "
+"per ogni gruppo. Tuttavia, puoi modificare il comportamento predefinito per "
+"ogni articolo email in uscita attivando o disattivando la cifratura e la "
+"firma (vedi l'esempio nello screenshot qui sotto con cifratura disattivata e "
+"firma attivata). Continua a leggere per saperne di più e per scoprire gli "
+"errori comuni."
 
 #: ../extras/secure-email.rst:None
 msgid ""
@@ -8922,11 +8923,10 @@ msgid ""
 "In the details, you can hover over the security status to see more "
 "information."
 msgstr ""
-"Le icone del lucchetto e del segno di spunta nella parte superiore di un "
-"messaggio indicano il suo stato di crittografia e firma. Fai clic su un "
-"articolo del messaggio in arrivo per visualizzarne i dettagli. Nei dettagli, "
-"puoi passare il mouse sopra lo stato di sicurezza per visualizzare ulteriori "
-"informazioni."
+"Le icone del lucchetto e della spunta nella parte superiore di un messaggio "
+"indicano il suo stato di cifratura e di firma. Fai clic su un articolo di "
+"messaggio in entrata per espandere i suoi dettagli. Nei dettagli puoi "
+"passare il mouse sullo stato di sicurezza per vedere maggiori informazioni."
 
 #: ../extras/secure-email.rst:58
 msgid "Status Icons for Incoming Emails"
@@ -9056,7 +9056,7 @@ msgstr "Risoluzione problemi"
 
 #: ../extras/secure-email.rst:126
 msgid "Sign: Unable to find certificate for validation"
-msgstr "Firma: Impossibile trovare il certificato per la convalida"
+msgstr "Firma: impossibile trovare il certificato per la validazione"
 
 #: ../extras/secure-email.rst:0
 msgid ""
@@ -9073,7 +9073,7 @@ msgid ""
 msgstr ""
 "Senza il certificato del mittente, Zammad non può verificare la firma del "
 "messaggio. Chiedi al tuo amministratore di aggiungere il certificato del "
-"mittente all'archivio certificati di Zammad."
+"mittente all'archivio dei certificati di Zammad."
 
 #: ../extras/secure-email.rst:123
 msgid ""
@@ -9089,8 +9089,7 @@ msgstr ""
 
 #: ../extras/secure-email.rst:137
 msgid "Encryption: Unable to find private key to decrypt"
-msgstr ""
-"Crittografia: Impossibile trovare la chiave privata per decrittografare"
+msgstr "Cifratura: impossibile trovare la chiave privata per decifrare"
 
 #: ../extras/secure-email.rst:0
 msgid ""
@@ -9124,7 +9123,7 @@ msgid ""
 "certificate store."
 msgstr ""
 "Chiedi al tuo amministratore di aggiungere il certificato del destinatario "
-"all'archivio certificati di Zammad."
+"all'archivio dei certificati di Zammad."
 
 #: ../extras/secure-email.rst:148
 msgid "The ``Sign`` button is disabled"
@@ -9136,7 +9135,7 @@ msgid ""
 "certificate store."
 msgstr ""
 "Chiedi al tuo amministratore di verificare la chiave privata della tua "
-"organizzazione nell'archivio certificati di Zammad."
+"organizzazione nell'archivio dei certificati di Zammad."
 
 #: ../extras/secure-email.rst:153
 msgid "I can see a ``PGP`` and ``S/MIME`` button. What should I do?"
