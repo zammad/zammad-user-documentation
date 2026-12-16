@@ -24,7 +24,7 @@ msgid "Zammad supports a wide array of keyboard shortcuts to expedite your workf
 msgstr ""
 
 #: ../advanced/keyboard-shortcuts.rst:8
-#: ../basics/zammad-glossary.rst:511
+#: ../basics/zammad-glossary.rst:521
 #: ../basics/zammad-ui.rst:15
 #: ../extras/chat.rst:12
 #: ../extras/customers.rst:7
@@ -1071,7 +1071,7 @@ msgstr ""
 
 #: ../advanced/suggested-workflows.rst:91
 #: ../basics/ticket-basics.rst:145
-#: ../basics/zammad-glossary.rst:518
+#: ../basics/zammad-glossary.rst:528
 msgid "Owner"
 msgstr ""
 
@@ -1081,7 +1081,7 @@ msgstr ""
 
 #: ../advanced/suggested-workflows.rst:93
 #: ../basics/ticket-basics.rst:90
-#: ../basics/zammad-glossary.rst:555
+#: ../basics/zammad-glossary.rst:565
 msgid "Priority"
 msgstr ""
 
@@ -1673,7 +1673,7 @@ msgid "When choosing **Send Email**, the customer receives an email with the tit
 msgstr ""
 
 #: ../basics/create-tickets.rst:35
-#: ../basics/zammad-glossary.rst:737
+#: ../basics/zammad-glossary.rst:747
 msgid "Title"
 msgstr ""
 
@@ -1992,7 +1992,7 @@ msgid "It is even possible to create custom fields for tickets (for groups and u
 msgstr ""
 
 #: ../basics/ticket-basics.rst:61
-#: ../basics/zammad-glossary.rst:684
+#: ../basics/zammad-glossary.rst:694
 msgid "State"
 msgstr ""
 
@@ -2053,7 +2053,7 @@ msgid "Be aware that customers can't set a priority for their own tickets. Other
 msgstr ""
 
 #: ../basics/ticket-basics.rst:119
-#: ../basics/zammad-glossary.rst:710
+#: ../basics/zammad-glossary.rst:720
 #: ../extras/knowledge-base.rst:212
 msgid "Tags"
 msgstr ""
@@ -2460,7 +2460,7 @@ msgid "You can learn more on our `Autosave landing page <https://zammad.com/en/p
 msgstr ""
 
 #: ../basics/zammad-glossary.rst:80
-#: ../basics/zammad-glossary.rst:621
+#: ../basics/zammad-glossary.rst:631
 #: ../extras/user-menu-profile-settings.rst:0
 msgid "Avatar"
 msgstr ""
@@ -2618,7 +2618,7 @@ msgid "D"
 msgstr ""
 
 #: ../basics/zammad-glossary.rst:195
-#: ../basics/zammad-glossary.rst:613
+#: ../basics/zammad-glossary.rst:623
 #: ../extras/dashboard.rst:2
 msgid "Dashboard"
 msgstr ""
@@ -2880,7 +2880,7 @@ msgid "You can learn more on our `Kibana landing page <https://zammad.com/en/pro
 msgstr ""
 
 #: ../basics/zammad-glossary.rst:413
-#: ../basics/zammad-glossary.rst:615
+#: ../basics/zammad-glossary.rst:625
 #: ../extras/knowledge-base.rst:2
 msgid "Knowledge Base"
 msgstr ""
@@ -3012,376 +3012,400 @@ msgstr ""
 msgid "O"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:502
+#: ../basics/zammad-glossary.rst:512
 #: ../extras/customers.rst:0
 msgid "Organization"
 msgstr ""
 
 #: ../basics/zammad-glossary.rst:499
-msgid "An organization identifies a grouping of customers that operate under the same roof or within the same customer group. If a customer whose organization is \"sharing\" logs in to the customer interface, this user has access to all tickets of his organization."
+msgid "An organization identifies a grouping of customers that operate under the same roof or within the same customer group."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:505
-msgid "Overviews are your starting point to work on tickets. You can think of overviews as a kind of filter for existing tickets. Some basic overviews are shipped with Zammad by default. If you want to have a custom overview, ask your admin to create it."
+#: ../basics/zammad-glossary.rst:502
+msgid "The ticket sharing of an organization determines whether its members can see and update the tickets of the other members. Members always see their own tickets."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:506
+msgid "**Everyone**: every member can see and update the tickets of the other members."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:508
+msgid "**Per role**: the members holding one of the selected roles can do so."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:509
+msgid "**Per member**: only the selected members can do so."
 msgstr ""
 
 #: ../basics/zammad-glossary.rst:510
+msgid "**None**: no member sees or updates the tickets of the other members."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:512
+msgid "Only an admin can change the ticket sharing of an organization."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:515
+msgid "Overviews are your starting point to work on tickets. You can think of overviews as a kind of filter for existing tickets. Some basic overviews are shipped with Zammad by default. If you want to have a custom overview, ask your admin to create it."
+msgstr ""
+
+#: ../basics/zammad-glossary.rst:520
 msgid "For more information please have a look in :doc:`/basics/find-tickets`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:514
+#: ../basics/zammad-glossary.rst:524
 msgid "The owner of a ticket is the person responsible for it and ensures that it is processed in the best possible way. Of course, ownership can be transferred to another agent. In this case, it is recommended to leave a handover note on the ticket so that the new owner knows what is expected of them."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:521
+#: ../basics/zammad-glossary.rst:531
 msgid "P"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:530
+#: ../basics/zammad-glossary.rst:540
 msgid "Parent/Child Relationship"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:524
+#: ../basics/zammad-glossary.rst:534
 msgid "If one ticket results in other subtasks (or additional correspondences), you can split it into several tickets. The main one will then be the parent ticket and the tickets with related subtopics are children. By the way: in the same way, you can also merge two tickets into one."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:529
+#: ../basics/zammad-glossary.rst:539
 msgid "Learn more about this function on this page: :doc:`/advanced/ticket-actions/link`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:546
+#: ../basics/zammad-glossary.rst:556
 msgid "Placetel"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:533
+#: ../basics/zammad-glossary.rst:543
 msgid "Placetel is a Cloud Telephone System that allows users to make phone calls via VoIP. Use your regular phone number and call someone directly on their mobile or landline while still having all communication in one place (aka Zammad)."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:538
+#: ../basics/zammad-glossary.rst:548
 msgid "Integrating a Placetel account with Zammad provides users with a call log, making the history of their correspondences even more accurate. Callers are identified directly by their caller ID - a key function that saves agents a lot of time when assigning callers."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:543
+#: ../basics/zammad-glossary.rst:553
 msgid "Administrators can learn more on the :admin-docs:`Placetel CTI </system/integrations/cti/placetel.html>` integration page. Agents can learn more about this function on this page: :doc:`/extras/caller-log`"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:549
+#: ../basics/zammad-glossary.rst:559
 msgid "Every ticket gets assigned a priority. By default, the priority is 2 (normal). But it can be changed to either 1 (low) or 3 (high)."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:553
+#: ../basics/zammad-glossary.rst:563
 msgid "Priorities can even be adjusted or extended to fit your needs. Your administrator can find more information :admin-docs:`here </system/objects.html#system-attributes>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:558
+#: ../basics/zammad-glossary.rst:568
 msgid "Q"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:563
+#: ../basics/zammad-glossary.rst:573
 msgid "R"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:573
+#: ../basics/zammad-glossary.rst:583
 msgid "Release"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:566
+#: ../basics/zammad-glossary.rst:576
 msgid "Every few months, we bring a new version of Zammad into the world, which is called a release. It all started with Zammad 1.0."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:569
+#: ../basics/zammad-glossary.rst:579
 msgid "Every release adds new features to our software. There are major and minor releases: major releases (such as Zammad 1.0, 2.0, etc.) bring major changes. Minor releases are installed on top of them (such as 1.1, 2.1, etc.) and bring smaller updates."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:581
-#: ../basics/zammad-glossary.rst:622
+#: ../basics/zammad-glossary.rst:591
+#: ../basics/zammad-glossary.rst:632
 #: ../extras/reporting.rst:2
 msgid "Reporting"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:576
+#: ../basics/zammad-glossary.rst:586
 msgid "The reporting helps keeping an overview over stats and numbers (e.g. created tickets per month). There are two types of reporting: the reporting functionality integrated in Zammad and the reporting with external tools."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:580
+#: ../basics/zammad-glossary.rst:590
 msgid "Admins can find further information :admin-docs:`here </manage/report-profiles.html>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:594
+#: ../basics/zammad-glossary.rst:604
 msgid "Role"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:584
+#: ../basics/zammad-glossary.rst:594
 msgid "Everyone who logs into Zammad has a predefined role. There are three types: admin, agent, and customer."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:587
+#: ../basics/zammad-glossary.rst:597
 msgid "Admins have the most rights: they can define roles, permissions, and settings for the entire team and instance."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:590
+#: ../basics/zammad-glossary.rst:600
 msgid "Agents can view and edit tickets, but not change any settings other than those of their own profiles."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:593
+#: ../basics/zammad-glossary.rst:603
 msgid "Customers can view their tickets' processing status in their individual Customer Interface."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:597
+#: ../basics/zammad-glossary.rst:607
 msgid "S"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:604
+#: ../basics/zammad-glossary.rst:614
 msgid "Scheduler"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:600
+#: ../basics/zammad-glossary.rst:610
 msgid "The scheduler is one of Zammad's automation features. An admin can define specific conditions and actions which are applied to tickets with matching conditions in a time based manner. More information in the admin documentation in the :admin-docs:`scheduler section </manage/scheduler.html>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:624
+#: ../basics/zammad-glossary.rst:634
 #: ../basics/zammad-ui.rst:85
 msgid "Sidebar"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:607
+#: ../basics/zammad-glossary.rst:617
 msgid "The sidebar on the left side contains all relevant places and object you might need. Depending on the configured channels and your permissions, it might not include all sections which are listed below:"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:611
+#: ../basics/zammad-glossary.rst:621
 msgid "Search bar"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:612
+#: ../basics/zammad-glossary.rst:622
 msgid "Notification section"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:614
+#: ../basics/zammad-glossary.rst:624
 #: ../extras/user-menu-profile-settings.rst:0
 msgid "Overviews"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:616
+#: ../basics/zammad-glossary.rst:626
 msgid "Customer Chat"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:617
+#: ../basics/zammad-glossary.rst:627
 msgid "Phone"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:618
+#: ../basics/zammad-glossary.rst:628
 msgid "One or more open tickets"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:619
+#: ../basics/zammad-glossary.rst:629
 msgid "Bottom section:"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:623
+#: ../basics/zammad-glossary.rst:633
 msgid "Admin settings"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:624
+#: ../basics/zammad-glossary.rst:634
 msgid "Button for ticket creation"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:633
+#: ../basics/zammad-glossary.rst:643
 msgid "Signature"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:627
+#: ../basics/zammad-glossary.rst:637
 msgid "The signature is your footer in an outgoing message. Your customers may find contact details and the name of your company/department there. It can even contain your :ref:`avatar image <glossary-avatar>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:632
+#: ../basics/zammad-glossary.rst:642
 msgid "It can be customized by your admin. Further information can be found :admin-docs:`here </channels/email/signatures.html>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:644
+#: ../basics/zammad-glossary.rst:654
 msgid "Sipgate"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:636
+#: ../basics/zammad-glossary.rst:646
 msgid "Sipgate is a SaaS solution for internet telephony. The Zammad integration for Sipgate provides users with a detailed call overview. If you have a customer that wants to get connected to a certain agent, the caller log will tell you if this colleague is currently available."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:641
+#: ../basics/zammad-glossary.rst:651
 msgid "Administrators can learn more on the :admin-docs:`Sipgate CTI </system/integrations/cti/sipgate.html>` integration page. Agents can learn more about this function on this page: :doc:`/extras/caller-log`"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:659
+#: ../basics/zammad-glossary.rst:669
 msgid "SLA"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:649
+#: ../basics/zammad-glossary.rst:659
 msgid "A Service Level Agreement (SLA) is a contract between an end-user and a company that defines the minimum expected service requirements including quality, availability, and punctuality. They are used to set expectations and hold companies accountable for keeping their promises."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:655
+#: ../basics/zammad-glossary.rst:665
 msgid "You can easily set up SLAs in Zammad and define parameters such as the time for the first response, an update, and a solution. Once the deadline has been reached, the ticket will escalate."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:659
+#: ../basics/zammad-glossary.rst:669
 msgid "You can learn more on our `SLA landing page <https://zammad.com/en/product/features/sla>`_."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:665
+#: ../basics/zammad-glossary.rst:675
 msgid "Splitting tickets"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:662
+#: ../basics/zammad-glossary.rst:672
 msgid "In case a ticket contains more than one issue and you want to handle it in a separate ticket, you can split the ticket. Zammad creates a new ticket then based on the selected article for splitting. See :doc:`/advanced/ticket-actions` for more information."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:674
+#: ../basics/zammad-glossary.rst:684
 msgid "SSO"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:668
+#: ../basics/zammad-glossary.rst:678
 msgid "Single-sign-on (SSO) allows you to access all your systems and devices with just one login. There are various providers that make this process easy and secure. Zammad currently supports SSO via SAML and Shibboleth."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:672
+#: ../basics/zammad-glossary.rst:682
 msgid "🤓 Self Hosted users can also use Kerberos authentication."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:674
+#: ../basics/zammad-glossary.rst:684
 msgid "You can learn more on our `SSO landing page <https://zammad.com/en/product/features/sso>`_."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:677
+#: ../basics/zammad-glossary.rst:687
 msgid "Every ticket has a state. You can change it once you've updated the ticket. There are four types of states, and they are all color-coded."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:680
+#: ../basics/zammad-glossary.rst:690
 msgid "Learn more about states and their color coding on this page: :ref:`ticket-attributes`"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:683
+#: ../basics/zammad-glossary.rst:693
 msgid "The available states can be changed or extended. Your admin can find further information :admin-docs:`here </system/objects.html#system-attributes>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:694
+#: ../basics/zammad-glossary.rst:704
 msgid "S/MIME"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:687
+#: ../basics/zammad-glossary.rst:697
 msgid "S/MIME is the most widely-supported method for secure email communication. By activating it in Zammad, all messages sent from Zammad will be signed and encrypted."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:691
+#: ../basics/zammad-glossary.rst:701
 msgid "Administrators can learn more about S/MIME :admin-docs:`in the admin documentation </system/integrations/smime/index.html>`, if you're an agent you can learn more about the functionality on this page: :doc:`/extras/secure-email`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:697
+#: ../basics/zammad-glossary.rst:707
 msgid "T"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:700
+#: ../basics/zammad-glossary.rst:710
 msgid "Tags help you to categorize tickets. You can define them based on your use case. For example, if you're a retail business, your tags could be based on your product categories to help you organize tickets by the type of product they refer to. But they could also be based on the type of request, e.g. refund, delivery issue, missing…"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:707
+#: ../basics/zammad-glossary.rst:717
 msgid "Administrators can learn more about tags :admin-docs:`here </manage/tags.html>`. Agents can learn more about this function on this page: :ref:`ticket-attributes`"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:724
+#: ../basics/zammad-glossary.rst:734
 msgid "Text module"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:713
+#: ../basics/zammad-glossary.rst:723
 msgid "If you find that you send the same answers / text bits over and over again, you can save yourself a bunch of work and create a text module. This way, you just need to type :kbd:`::` shortcut and the pre-defined paragraph will automatically appear in your article."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:718
+#: ../basics/zammad-glossary.rst:728
 msgid "For example, here at Zammad, we have a text module with the shortcut ``::ilff``, which turns into ``I look forward to your feedback``."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:721
+#: ../basics/zammad-glossary.rst:731
 msgid "Administrators can learn more about text modules :admin-docs:`here </manage/text-modules.html>`. Agents can learn more about this function on this page: :doc:`/advanced/text-modules`"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:731
+#: ../basics/zammad-glossary.rst:741
 msgid "(Ticket) Template"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:727
+#: ../basics/zammad-glossary.rst:737
 msgid "If you create many similar tickets or write many similar texts, you can create a template for them. This is helpful for introductions to your product/service or for drawing up an offer. It's a real time-saver!"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:731
+#: ../basics/zammad-glossary.rst:741
 msgid "You can learn more on this page: :doc:`/advanced/ticket-templates`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:734
+#: ../basics/zammad-glossary.rst:744
 msgid "The title of a ticket is different based on the channel it came in. You can find the title in the sidebar and in the top area in the ticket view. If the title is not very meaningful, you can change it by clicking on the title in a ticket view."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:743
+#: ../basics/zammad-glossary.rst:753
 msgid "Ticket hook"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:740
+#: ../basics/zammad-glossary.rst:750
 msgid "The ticket hook is the identifier of a ticket. By default, it is ``Ticket#`` with an appended number (e.g. ``Ticket#904627``). It can be changed by an admin. See :admin-docs:`here </settings/ticket.html>` for further information."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:750
+#: ../basics/zammad-glossary.rst:760
 msgid "Trigger"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:746
+#: ../basics/zammad-glossary.rst:756
 msgid "Triggers are one of Zammad's automation features. An admin can define specific conditions and actions which are applied to tickets with matching conditions. More information in the admin documentation in the :admin-docs:`trigger section </manage/trigger.html>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:753
+#: ../basics/zammad-glossary.rst:763
 msgid "U"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:759
+#: ../basics/zammad-glossary.rst:769
 msgid "User"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:756
+#: ../basics/zammad-glossary.rst:766
 msgid "A user is any user of the ticket system. Each user is assigned certain permissions, which allow them to access certain areas and information. Users can have various roles, with the standard options being agent, admin, and customer."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:762
+#: ../basics/zammad-glossary.rst:772
 msgid "V"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:767
+#: ../basics/zammad-glossary.rst:777
 msgid "W"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:776
+#: ../basics/zammad-glossary.rst:786
 msgid "Webhooks"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:770
+#: ../basics/zammad-glossary.rst:780
 msgid "In a nutshell, webhooks are an easy way for systems to communicate with each other and allow you to send real-time data to any other application. We use them to allow our users to inform a third-party system about new information in Zammad."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:775
+#: ../basics/zammad-glossary.rst:785
 msgid "Learn more about webhooks on :admin-docs:`this page </manage/webhook.html>`."
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:779
+#: ../basics/zammad-glossary.rst:789
 msgid "X"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:784
+#: ../basics/zammad-glossary.rst:794
 msgid "Y"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:789
+#: ../basics/zammad-glossary.rst:799
 msgid "Z"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:791
+#: ../basics/zammad-glossary.rst:801
 msgid "Zammad"
 msgstr ""
 
-#: ../basics/zammad-glossary.rst:792
+#: ../basics/zammad-glossary.rst:802
 msgid "Zammad is the greatest helpdesk in the world. Period."
 msgstr ""
 

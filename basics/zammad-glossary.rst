@@ -498,8 +498,18 @@ O
 Organization
    An organization identifies a grouping of customers that operate under the
    same roof or within the same customer group.
-   If a customer whose organization is "sharing" logs in to the customer
-   interface, this user has access to all tickets of his organization.
+
+   The ticket sharing of an organization determines whether its members can
+   see and update the tickets of the other members. Members always see their
+   own tickets.
+
+   - **Everyone**: every member can see and update the tickets of the other
+     members.
+   - **Per role**: the members holding one of the selected roles can do so.
+   - **Per member**: only the selected members can do so.
+   - **None**: no member sees or updates the tickets of the other members.
+
+   Only an admin can change the ticket sharing of an organization.
 
 Overview
    Overviews are your starting point to work on tickets. You can think of
