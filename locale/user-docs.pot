@@ -4211,10 +4211,12 @@ msgid "Unlike (primary) organizations, you can assign several organizations to t
 msgstr ""
 
 #: ../extras/customers.rst:0
+#: ../extras/organizations.rst:70
 msgid "VIP"
 msgstr ""
 
 #: ../extras/customers.rst:64
+#: ../extras/organizations.rst:67
 msgid "Like the ticket priority, the VIP state doesn't actually do anything out-of-the-box. But admins can set up automation rules based on this value or use it as a filter for custom :ref:`overviews <overviews>`. Ask your administrator about how you should use this attribute."
 msgstr ""
 
@@ -5123,7 +5125,7 @@ msgid "Use the ticket sidebar to view and manage organization profiles."
 msgstr ""
 
 #: ../extras/organizations.rst:17
-#: ../extras/organizations.rst:50
+#: ../extras/organizations.rst:92
 msgid "Ticket sidebar (organization view)"
 msgstr ""
 
@@ -5157,26 +5159,66 @@ msgid "The edit organization dialog."
 msgstr ""
 
 #: ../extras/organizations.rst:37
+msgid "Organization Attributes"
+msgstr ""
+
+#: ../extras/organizations.rst:64
+msgid "Ticket sharing"
+msgstr ""
+
+#: ../extras/organizations.rst:40
+msgid "Decides which users of the organization can see and update the tickets of its other members. Members always see and update their own tickets. The setting belongs to an agent with admin permissions, the members of the organization cannot change it themselves."
+msgstr ""
+
+#: ../extras/organizations.rst:45
+msgid "**None** (default): members see and update their own tickets only. This fits organizations that serve as an umbrella only, for example a company whose departments handle their tickets independently of each other."
+msgstr ""
+
+#: ../extras/organizations.rst:48
+msgid "**Per role**: members of a selected role see and update all tickets of the whole organization. All selected roles form one single group, so a member of one role also sees the tickets of the members in the other selected roles. The picker offers the customer roles of your Zammad, which your administrator creates. A typical use is an organization whose support staff works as one team, while the other employees only see their own tickets."
+msgstr ""
+
+#: ../extras/organizations.rst:55
+msgid "**Per member**: only the selected members form the group. They see and update all tickets of the whole organization. A typical use is a small team or a single coordinator, for which roles would be too broad."
+msgstr ""
+
+#: ../extras/organizations.rst:58
+msgid "**Everyone**: every member sees and updates all tickets of the whole organization. A typical use is a small company in which everybody answers tickets."
+msgstr ""
+
+#: ../extras/organizations.rst:62
+msgid "Members who are not part of the group see their own tickets only. The group also gets access to the overviews that are reserved for organizations, such as **My Organization Tickets**."
+msgstr ""
+
+#: ../extras/organizations.rst:76
+msgid "Domain based assignment"
+msgstr ""
+
+#: ../extras/organizations.rst:73
+msgid "When it is enabled, Zammad adds newly created users with an email address of the organization's domain to the organization automatically. The setting belongs to your administrator and requires the organization's domain, which is set in the **Domain** field."
+msgstr ""
+
+#: ../extras/organizations.rst:79
 msgid "Organization Stats"
 msgstr ""
 
-#: ../extras/organizations.rst:39
+#: ../extras/organizations.rst:81
 msgid "With organizations, you can answer questions like:"
 msgstr ""
 
-#: ../extras/organizations.rst:41
+#: ../extras/organizations.rst:83
 msgid "\"How many tickets has this company had to file in the last 12 months?\""
 msgstr ""
 
-#: ../extras/organizations.rst:42
+#: ../extras/organizations.rst:84
 msgid "\"How many tickets does this company have open right now?\""
 msgstr ""
 
-#: ../extras/organizations.rst:43
+#: ../extras/organizations.rst:85
 msgid "\"How old is the oldest open ticket from this company?\""
 msgstr ""
 
-#: ../extras/organizations.rst:50
+#: ../extras/organizations.rst:92
 msgid "Click the 🏢 button in the ticket sidebar to see a detailed breakdown of the organization's stats."
 msgstr ""
 
